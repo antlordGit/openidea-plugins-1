@@ -1,0 +1,6 @@
+repository = "https://github.com/antlordGit/openidea-plugins"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/antlordGit/openidea-plugins/releases/download/v0.1.0/antlord.agent-panel-0.1.0.oiplugin"
+sha256 = "d85c47c7c9bc78de3849e4b3d0e3b7ca10844aa260a366f6e0f7ce6728165bd5"

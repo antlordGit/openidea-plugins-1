@@ -1,0 +1,6 @@
+repository = "https://github.com/antlordGit/openidea-plugins"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/antlordGit/openidea-plugins/releases/download/v0.1.0/antlord.commit-0.1.0.oiplugin"
+sha256 = "de9ff96951af5e10244b1e5b817e91ff1c1dbb106bdc0b5f9d5e743e9bb8ce16"
