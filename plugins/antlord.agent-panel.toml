@@ -59,3 +59,8 @@ sha256 = "445ae04b77ad77003a42077636076ccac151bea31900fe120f097149f6509e83"
 version = "0.2.1"
 package = "https://github.com/antlordGit/openidea-plugins/releases/download/v0.2.1/antlord.agent-panel-0.2.1.oiplugin"
 sha256 = "b5ec9035262b2377095132e397f596ccf512a4a78111ea9ba24db89e447f4a33"
+
+[[versions]]
+version = "0.2.2"
+package = "https://github.com/antlordGit/openidea-plugins/releases/download/v0.2.2/antlord.agent-panel-0.2.2.oiplugin"
+sha256 = "f1ec359cf37e881fc82abf2eea3b2c782517eaaae15d1a4d7a325a633dab0ab0"
